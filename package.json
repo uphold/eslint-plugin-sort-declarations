@@ -36,7 +36,7 @@
   },
   "devDependencies": {
     "@eslint/js": "8.57.0",
-    "@typescript-eslint/parser": "8.22.0",
+    "@typescript-eslint/parser": "8.75.0",
     "@uphold/github-changelog-generator": "^4.0.2",
     "eslint": "8.57.0",
     "eslint-config-prettier": "^10.1.8",
